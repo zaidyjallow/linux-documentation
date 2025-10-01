@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Linux Documentation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <h2>Linux Docs</h2>
+    <a href="#intro">Introduction</a>
+    <a href="#basic">Basic Commands</a>
+    <a href="#files">File Management</a>
+    <a href="#users">User Management</a>
+    <a href="#network">Networking</a>
+    <a href="#processes">Processes</a>
+    <a href="#conclusion">Conclusion</a>
+  </nav>
+
+  <main>
+    <section id="intro">
+      <h1>Introduction</h1>
+      <p>Linux is a free, open-source operating system kernel first developed by Linus Torvalds in 1991. 
+      Today, it powers servers, desktops, smartphones (Android), and embedded devices.</p>
+      <p>Unlike Windows or macOS, Linux is highly customizable and has many distributions (distros) 
+      such as Ubuntu, Fedora, Debian, and Arch Linux. Each distro is tailored for different purposes, 
+      from beginner-friendly desktops to enterprise-grade servers.</p>
+    </section>
+
+    <section id="basic">
+      <h1>Basic Commands</h1>
+      <p>Linux commands are executed in the terminal (shell). Some fundamental commands include:</p>
+      <ul>
+        <li><code>pwd</code> → Displays the current working directory.</li>
+        <li><code>ls</code> → Lists files and directories in the current location.</li>
+        <li><code>cd [dir]</code> → Navigates into a directory.</li>
+        <li><code>clear</code> → Clears the terminal screen.</li>
+        <li><code>man [command]</code> → Shows the manual page for a command.</li>
+      </ul>
+      <p>Learning these basics helps you navigate and interact with the system efficiently.</p>
+    </section>
+
+    <section id="files">
+      <h1>File Management</h1>
+      <p>Linux treats everything as a file, whether it's text, programs, or devices. 
+      File management commands are essential for daily tasks:</p>
+      <ul>
+        <li><code>touch file.txt</code> → Creates an empty file.</li>
+        <li><code>cp file1 file2</code> → Copies a file.</li>
+        <li><code>mv file1 folder/</code> → Moves or renames a file.</li>
+        <li><code>rm file.txt</code> → Deletes a file.</li>
+        <li><code>cat file.txt</code> → Displays file content.</li>
+      </ul>
+      <p>Directories can be created with <code>mkdir</code>, and entire directories can be removed with 
+      <code>rm -r folder</code>.</p>
+    </section>
+
+    <section id="users">
+      <h1>User Management</h1>
+      <p>Linux is a multi-user system, meaning multiple users can work on the same machine simultaneously. 
+      Some key commands include:</p>
+      <ul>
+        <li><code>whoami</code> → Shows the current user.</li>
+        <li><code>adduser name</code> → Creates a new user.</li>
+        <li><code>passwd name</code> → Sets or changes a user’s password.</li>
+        <li><code>su [user]</code> → Switches to another user account.</li>
+        <li><code>sudo [command]</code> → Executes a command as an administrator.</li>
+      </ul>
+      <p>Permissions are important for managing security and controlling access to files and directories.</p>
+    </section>
+
+    <section id="network">
+      <h1>Networking</h1>
+      <p>Linux provides tools to check connectivity and configure network settings:</p>
+      <ul>
+        <li><code>ping google.com</code> → Tests if you can reach Google’s server.</li>
+        <li><code>ifconfig</code> (or <code>ip addr</code>) → Displays network interfaces.</li>
+        <li><code>curl http://example.com</code> → Fetches a webpage or API response.</li>
+        <li><code>scp file user@host:/path</code> → Copies a file to another machine over SSH.</li>
+      </ul>
+      <p>Networking commands are vital for system administrators and developers working on servers.</p>
+    </section>
+
+    <section id="processes">
+      <h1>Processes</h1>
+      <p>Every running program in Linux is called a process. Process management allows monitoring 
+      and controlling these programs:</p>
+      <ul>
+        <li><code>ps</code> → Lists currently running processes.</li>
+        <li><code>top</code> → Displays system processes in real time (CPU, memory usage).</li>
+        <li><code>kill [PID]</code> → Terminates a process by its ID.</li>
+        <li><code>htop</code> → An interactive process viewer (if installed).</li>
+      </ul>
+      <p>Managing processes helps troubleshoot unresponsive applications and monitor system performance.</p>
+    </section>
+
+    <section id="conclusion">
+      <h1>Conclusion</h1>
+      <p>Linux is a flexible, powerful operating system that forms the backbone of modern computing. 
+      By learning its commands, file management, user controls, networking, and processes, 
+      you can become proficient in system administration and development.</p>
+      <p>Mastering Linux not only boosts technical skills but also opens doors in IT, cloud computing, and cybersecurity.</p>
+    </section>
+  </main>
+</body>
+</html>
